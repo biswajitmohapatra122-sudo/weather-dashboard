@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherCast + News Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WeatherCast Dashboard</h1>
+            <p id="greeting">Hello!</p>
+        </header>
+
+        <section class="weather-section">
+            <h2>Current Weather</h2>
+            <div class="weather-card">
+                <h3 id="city-name">Loading...</h3>
+                <p id="weather-desc">Fetching weather...</p>
+                <p class="temp" id="temp">--°</p>
+                <p class="range" id="range">High --° • Low --°</p>
+                <p>Humidity: <span id="humidity">--%</span></p>
+                <p>Wind: <span id="wind">-- KpH</span></p>
+            </div>
+        </section>
+
+        <section class="news-section">
+            <h2>Latest News</h2>
+            <ul id="news-list">
+                <li>Loading news...</li>
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
